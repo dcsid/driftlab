@@ -1,0 +1,24 @@
+.DS_Store
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+
+# Node / Next.js
+node_modules/
+.next/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Editors
+.idea/
+.vscode/

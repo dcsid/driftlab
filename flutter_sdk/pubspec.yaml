@@ -1,0 +1,29 @@
+name: driftlab_sdk
+description: DriftLab Flutter experimentation SDK for feature flags, experiments, and analytics.
+version: 0.1.0
+homepage: https://example.com/driftlab
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.5
+  dio: ^5.7.0
+  flutter_riverpod: ^2.5.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  json_annotation: ^4.9.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.13
+  json_serializable: ^6.9.0
+  lints: ^5.1.1
+
+flutter:
+  uses-material-design: false
