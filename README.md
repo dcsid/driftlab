@@ -17,7 +17,7 @@ Mobile teams often hardcode experiments or rely on analytics tools that are not 
 - turn risky features off instantly
 - simulate realistic traffic before real users exist
 
-This makes DriftLab strong as both a technical project and a recruiter demo because it covers backend systems, mobile SDK design, frontend control surfaces, and measurable product thinking.
+DriftLab covers backend systems, mobile SDK design, frontend control surfaces, and measurable product thinking in one integrated platform.
 
 ## High-Level Architecture
 
@@ -319,30 +319,6 @@ curl -X POST http://localhost:8000/api/v1/simulations/run \
     "seed": 42
   }'
 ```
-
-## Recruiter Demo Walkthrough
-
-An effective live demo flow:
-
-1. Open the dashboard overview and show active experiments plus total events.
-2. Open the experiment detail page and show rollout percentage, variants, and charts.
-3. Launch the Flutter demo app and explain that it uses the reusable SDK.
-4. Show whichever onboarding or CTA variant the current anonymous user was assigned.
-5. Long-press into the hidden debug screen and force the opposite variant.
-6. Return to the app and show the UI change instantly.
-7. Trigger task creation, complete a focus session, and click the premium prompt.
-8. Return to the debug screen and inspect the recent event stream with assignment context.
-9. Run a simulation from the dashboard.
-10. Refresh the experiment detail view and show updated metrics.
-
-## Resume Positioning
-
-Sample bullets:
-
-- Built DriftLab, a Flutter experimentation platform with a reusable client SDK, remote config, feature flags, deterministic A/B assignment, and local config caching.
-- Developed a FastAPI/PostgreSQL control plane for experiment management, event ingestion, rollout control, simulation runs, and variant-level metrics.
-- Created a Next.js admin dashboard for managing flags and experiments, launching simulations, and visualizing conversion performance with Recharts.
-- Implemented a polished Flutter demo app with experiment-aware onboarding, CTA, premium prompt, and a hidden debug console for variant and flag overrides.
 
 ## Testing and Verification
 
